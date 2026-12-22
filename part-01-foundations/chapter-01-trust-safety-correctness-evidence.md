@@ -11,7 +11,7 @@
 | **Optional depth** | Conditional risk, confidence bounds, claim–evidence formalism |
 | **After this chapter** | You can state a scoped claim, separate several kinds of evidence, and build a small independent checker |
 | **Research anchors** | Amodei et al. (2016); Barr et al. (2015); Greenblatt et al. (2024); Geiger et al. (2025) |
-| **Case-study connections** | [Coding agents, Ch. 19] · [Reasoning monitors, Ch. 20] · [Mechanistic interpretation, Ch. 21]( · [Embodied AI, Ch. 22] |
+| **Case-study connections** | [Coding agents, Ch. 19] · [Reasoning monitors, Ch. 20] · [Mechanistic interpretation, Ch. 21] · [Embodied AI, Ch. 22] |
 
 ## Chapter map
 
