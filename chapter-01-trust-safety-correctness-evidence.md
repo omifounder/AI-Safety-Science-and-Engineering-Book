@@ -1,7 +1,7 @@
 # Chapter 1 — Trust, Safety, Correctness, and Evidence
 
 *Part I — Foundations*  
-**Concept2Code | First manuscript draft | 20 December 2026**
+**Concept2Code | First manuscript draft
 
 > **Central question.** When an AI system appears to work, what evidence justifies a claim that it is correct, trustworthy, or safe—and what would falsify that claim?
 
