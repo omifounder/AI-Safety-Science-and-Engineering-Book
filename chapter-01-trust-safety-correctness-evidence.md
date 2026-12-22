@@ -467,4 +467,4 @@ For a concept-by-concept visual tour, see the [Chapter 1 visual companion](../vi
 
 | ← Previous | Contents | Next → |
 |:---|:---:|---:|
-| [Preface](../preface.md) | [Book home and table of contents](../README.md) | [Chapter 2 — Architectures of Modern AI Systems](chapter-02-architectures-of-modern-ai-systems.md) |
+| [Preface](../preface.md) |  | [Chapter 2 — Architectures of Modern AI Systems](chapter-02-architectures-of-modern-ai-systems.md) |
