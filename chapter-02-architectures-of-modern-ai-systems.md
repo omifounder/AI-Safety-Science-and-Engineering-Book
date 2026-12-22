@@ -62,10 +62,10 @@ The boundary between layers is not necessarily a separate process. It is a scien
 
 ## 2.2 Autoregressive language models: likelihood is not a verdict
 
-An autoregressive language model represents a conditional distribution over token sequences. For prompt or context $x$ and output tokens $y_1,\dots,y_L$:
+An autoregressive language model represents a conditional distribution over token sequences. For prompt or context $x$ and output tokens $y_1,\ldots,y_L$:
 
 $$
-p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{<t}).
+p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{<t})
 $$
 
 This factorization is simply the chain rule represented through a learned conditional predictor. The training objective commonly encourages assigned probability to observed or preferred outputs under a particular training procedure. The equation does not specify a task correctness criterion, a moral intention, or a deployment safety guarantee.
@@ -85,15 +85,18 @@ This factorization is simply the chain rule represented through a learned condit
 
 ### A transformer is a computational graph, not just a text generator
 
-For a single attention head, write the input representation matrix as $X$, with token positions along its rows. Under a consistent row-vector convention,
+For a single attention head, write the input representation matrix as $X$, with token positions along its rows. Under a consistent row-vector convention:
 
 $$
-Q=XW_Q,\qquad K=XW_K,\qquad V=XW_V.
+Q=XW_Q,\qquad K=XW_K,\qquad V=XW_V
 $$
 
 $$
-A=\operatorname{softmax}_{\mathrm{row}}\left(\frac{QK^{\top}}{\sqrt{d_k}}+M\right),
-\qquad H=AVW_O.
+A=\operatorname{softmax}_{\mathrm{row}}\left(\frac{QK^{\top}}{\sqrt{d_k}}+M\right)
+$$
+
+$$
+H=AVW_O
 $$
 
 Here $M$ is an attention mask, such as one that prevents a causal decoder from attending to future token positions; $d_k$ is the key dimension. The head writes a transformed value mixture to a shared residual computation. Architectural details vary by checkpoint: normalization location, attention variants, caching, and routing can change which internal variable a hook actually alters.
@@ -102,8 +105,7 @@ Here $M$ is an attention mask, such as one that prevents a causal decoder from a
 > **📐 Equation & intuition — Attention has two distinct roles**
 >
 > $$
-> A=\operatorname{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}+M\right),
-> \qquad H=AVW_O.
+> A=\operatorname{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}+M\right),\qquad H=AVW_O
 > $$
 >
 > **Intuition:** The $QK$ interaction helps determine **where information is read**. The $V$ and $W_O$ transformations help determine **what information is written** downstream. An attention map alone does not establish how much a token influenced the final answer.
