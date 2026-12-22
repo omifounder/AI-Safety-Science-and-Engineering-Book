@@ -92,9 +92,13 @@ $$
 Q=XW_Q,\qquad K=XW_K,\qquad V=XW_V
 $$
 
+The attention weights are calculated as:
+
 $$
-A=\operatorname{softmax}_{\mathrm{row}}\left(\frac{QK^{\top}}{\sqrt{d_k}}+M\right)
+A=\mathrm{softmax}\left(\frac{QK^{\top}}{\sqrt{d_k}}+M\right)
 $$
+
+The head output is:
 
 $$
 H=AVW_O
@@ -105,9 +109,16 @@ Here $M$ is an attention mask, such as one that prevents a causal decoder from a
 > [!NOTE]
 > **📐 Equation & intuition — Attention has two distinct roles**
 >
+> The attention weights:
+>
 > $$
-> A=\operatorname{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}+M\right),
-> \qquad H=AVW_O
+> A=\mathrm{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}+M\right)
+> $$
+>
+> The head output:
+>
+> $$
+> H=AVW_O
 > $$
 >
 > **Intuition:** The $QK$ interaction helps determine **where information is read**. The $V$ and $W_O$ transformations help determine **what information is written** downstream. An attention map alone does not establish how much a token influenced the final answer.
