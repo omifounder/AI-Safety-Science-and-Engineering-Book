@@ -453,4 +453,4 @@ For a concept-by-concept visual tour, see the [Chapter 3 visual companion](../vi
 
 | ← Previous | Contents | Next → |
 |:---|:---:|---:|
-| [Chapter 2 — Architectures of Modern AI Systems](chapter-02-architectures-of-modern-ai-systems.md) | [Book home and table of contents](../README.md) | [Chapter 4 — Test Oracles and Independent Verification](../part-02-evaluation-verification/chapter-04-test-oracles-independent-verification.md) |
+| [Chapter 2 — Architectures of Modern AI Systems](chapter-02-architectures-of-modern-ai-systems.md) | |  |
