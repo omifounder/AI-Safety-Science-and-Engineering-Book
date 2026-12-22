@@ -105,6 +105,11 @@ This book is intended for:
 
 Readers should have a basic understanding of machine learning and modern AI systems. Relevant mathematical concepts are introduced or explained where needed, with an emphasis on connecting formal ideas to their practical meaning.
 
+## Available now — Part I: Foundations
+- [Chapter 1 — Trust, Safety, Correctness, and Evidence](part-01-foundations/chapter-01-trust-safety-correctness-evidence.md)
+- [Chapter 2 — Architectures of Modern AI Systems](part-01-foundations/chapter-02-architectures-of-modern-ai-systems.md)
+- [Chapter 3 — Objectives, Specifications, and Failure Modes](part-01-foundations/chapter-03-objectives-specifications-failure-modes.md)
+- [Code for Part I](code/)
 ![How to Use This Book](assets/how-to-use.svg)
 
 The six parts provide a broad learning path, but the book is designed to be modular.
