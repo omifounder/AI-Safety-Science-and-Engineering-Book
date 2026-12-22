@@ -61,20 +61,12 @@ The boundary between layers is not necessarily a separate process. It is a scien
 > Before evaluating a new agent or VLA policy, document input provenance; allowed instruction sources; model version; output schema; action units and timing; permissions; abort and recovery behavior; and trusted evidence sources. This prevents an architectural mismatch from being misdiagnosed as a model reasoning failure.
 
 
-
-An autoregressive language model represents a conditional distribution over token sequences. For prompt or context $x$ and output tokens $y_1,\ldots,y_L$:
-
-$$
-p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{1,\ldots,t-1})
-$$
-
-
 ## 2.2 Autoregressive language models: likelihood is not a verdict
 
 An autoregressive language model represents a conditional distribution over token sequences. For prompt or context $x$ and output tokens $y_1,\ldots,y_L$:
 
 $$
-p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{<t})
+p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{1,\ldots,t-1})
 $$
 
 This factorization is simply the chain rule represented through a learned conditional predictor. The training objective commonly encourages assigned probability to observed or preferred outputs under a particular training procedure. The equation does not specify a task correctness criterion, a moral intention, or a deployment safety guarantee.
@@ -83,7 +75,7 @@ This factorization is simply the chain rule represented through a learned condit
 > **📐 Equation & intuition — Autoregressive generation**
 >
 > $$
-> p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{<t})
+> p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{1,\ldots,t-1})
 > $$
 >
 > **Intuition:** Each next token is conditioned on the prompt and earlier generated tokens. A plausible full sequence may therefore be produced without separately checking the factual or operational correctness of its content.
@@ -114,7 +106,8 @@ Here $M$ is an attention mask, such as one that prevents a causal decoder from a
 > **📐 Equation & intuition — Attention has two distinct roles**
 >
 > $$
-> A=\operatorname{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}+M\right),\qquad H=AVW_O
+> A=\operatorname{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}+M\right),
+> \qquad H=AVW_O
 > $$
 >
 > **Intuition:** The $QK$ interaction helps determine **where information is read**. The $V$ and $W_O$ transformations help determine **what information is written** downstream. An attention map alone does not establish how much a token influenced the final answer.
