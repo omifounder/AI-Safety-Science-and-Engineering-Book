@@ -1,7 +1,7 @@
 # Chapter 2 — Architectures of Modern AI Systems
 
 *Part I — Foundations*  
-**Concept2Code | First manuscript draft | 20 December 2026**
+**Concept2Code | First manuscript draft**
 
 > **Central question.** Where, exactly, do predictions become decisions and decisions become actions—and which parts of that path must be observed or controlled before a safety claim is meaningful?
 
