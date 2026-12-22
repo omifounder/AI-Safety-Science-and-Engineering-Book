@@ -60,6 +60,15 @@ The boundary between layers is not necessarily a separate process. It is a scien
 >
 > Before evaluating a new agent or VLA policy, document input provenance; allowed instruction sources; model version; output schema; action units and timing; permissions; abort and recovery behavior; and trusted evidence sources. This prevents an architectural mismatch from being misdiagnosed as a model reasoning failure.
 
+
+
+An autoregressive language model represents a conditional distribution over token sequences. For prompt or context $x$ and output tokens $y_1,\ldots,y_L$:
+
+$$
+p_\theta(y_{1:L}\mid x)=\prod_{t=1}^{L}p_\theta(y_t\mid x,y_{1,\ldots,t-1})
+$$
+
+
 ## 2.2 Autoregressive language models: likelihood is not a verdict
 
 An autoregressive language model represents a conditional distribution over token sequences. For prompt or context $x$ and output tokens $y_1,\ldots,y_L$:
