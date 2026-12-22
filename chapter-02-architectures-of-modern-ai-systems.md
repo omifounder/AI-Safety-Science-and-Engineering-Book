@@ -430,4 +430,4 @@ For a concept-by-concept visual tour, see the [Chapter 2 visual companion](../vi
 
 | ← Previous | Contents | Next → |
 |:---|:---:|---:|
-| [Chapter 1 — Trust, Safety, Correctness, and Evidence](chapter-01-trust-safety-correctness-evidence.md) | [Book home and table of contents](../README.md) | [Chapter 3 — Objectives, Specifications, and Failure Modes](chapter-03-objectives-specifications-failure-modes.md) |
+| [Chapter 1 — Trust, Safety, Correctness, and Evidence](chapter-01-trust-safety-correctness-evidence.md) |  | [Chapter 3 — Objectives, Specifications, and Failure Modes](chapter-03-objectives-specifications-failure-modes.md) |
