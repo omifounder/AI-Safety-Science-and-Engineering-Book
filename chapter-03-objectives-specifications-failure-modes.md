@@ -1,7 +1,7 @@
 # Chapter 3 — Objectives, Specifications, and Failure Modes
 
 *Part I — Foundations*  
-**Concept2Code | First manuscript draft | 20 December 2026**
+**Concept2Code | First manuscript draft**
 
 > **Central question.** How can an AI system optimize its assigned objective, pass its evaluator, or complete its task—and nevertheless violate the behavior we intended?
 
