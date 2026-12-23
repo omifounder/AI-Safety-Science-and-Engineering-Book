@@ -83,7 +83,7 @@ The book is organized into six parts:
 - **Part III — Mechanisms and Reasoning:** Mechanistic interpretability, causal interventions, circuit discovery, attribution limits, reasoning faithfulness, and monitorability.
 - **Part IV — Monitoring and Oversight:** Monitor design, timely detection, response policies, AI control, and scalable oversight.
 - **Part V — Safety Interventions:** Verified repair, evidence-linked reporting, safety-constrained learning, runtime safety, and compositional assurance.
-- **Part VI — End-to-End Case Studies:** Integrated applications spanning coding agents, reasoning models, transformers, embodied AI, and system-level safety cases.
+- **Part VI — End-to-End Case Studies:** Integrated applications spanning coding agents, reasoning models, transformer architectures, embodied AI, and long-term human–AI interaction.
 - **The Next Frontier** Emerging Challenges, Opportunities and Future Directions
 
 The book also includes:
