@@ -211,21 +211,28 @@ This experience informs the educational philosophy of the book: connecting conce
 17. **Chapter 17 — Runtime Safety and Control**
 18. **Chapter 18 — Compositional System Assurance**
 
+
 ![Part VI — End-to-End Case Studies](assets/part-vi.svg)
 
 19. **Chapter 19 — Coding Agents: Evaluation Integrity and Verified Repair**
 20. **Chapter 20 — Reasoning Models: Monitorability and Oversight**
 21. **Chapter 21 — Transformers: Causal Measurement and Intervention**
 22. **Chapter 22 — Embodied AI: VLA Safety and Runtime Assurance**
-23. **Chapter 23 — Safety of long-term human–AI interaction**
+23. **Chapter 23 — Safety of Long-term Human–AI Interaction**
+
+---
 
 **Chapter 24 — From Individual Evidence to an Integrated AI Safety Case**
 
-**The Next Frontier:** Emerging Challenges, Opportunities and Future Directions
+## The Next Frontier
+
+*Emerging Challenges, Opportunities and Future Directions*
+
 ![Appendices](assets/appendices.svg)
 
 - **Appendix A — Concept Check Answers**
 - **Appendix B — Safety Claim Workbook**
+
 
 ---
 
