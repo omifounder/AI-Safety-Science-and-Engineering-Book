@@ -10,6 +10,7 @@
 *Concept2Code Series*
 
 **📖 Part I (Chapters 1–3) is now available, with code →** [Read it here](#available-now--part-i-foundations)
+
 ---
 
 > **A freely accessible technical book on AI safety — connecting scientific foundations, engineering methods, practical code, and end-to-end case studies.**
