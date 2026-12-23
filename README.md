@@ -217,8 +217,11 @@ This experience informs the educational philosophy of the book: connecting conce
 20. **Chapter 20 — Reasoning Models: Monitorability and Oversight**
 21. **Chapter 21 — Transformers: Causal Measurement and Intervention**
 22. **Chapter 22 — Embodied AI: VLA Safety and Runtime Assurance**
-23. **Chapter 23 — From Individual Evidence to an Integrated AI Safety Case**
+23. **Chapter 23 — Safety of long-term human–AI interaction**
 
+**Chapter 24 — From Individual Evidence to an Integrated AI Safety Case**
+
+**The Next Frontier:** Emerging Challenges, Opportunities and Future Directions
 ![Appendices](assets/appendices.svg)
 
 - **Appendix A — Concept Check Answers**
