@@ -31,6 +31,18 @@ flowchart TD
 
 *Figure 1.1 — An original teaching diagram of the evidence chain. The arrows describe a reasoning workflow, not a universal certification procedure.*
 
+```mermaid
+flowchart TD
+    A["1. Data Collection<br/>User behaviour, item metadata,<br/>context and feedback"]
+    B["2. Candidate Generation<br/>Retrieve a few hundred or thousand<br/>relevant items from a large catalogue"]
+    C["3. Ranking<br/>Score and order candidates<br/>using ML / deep learning models"]
+    D["4. Re-ranking & Business Rules<br/>Apply diversity, freshness, constraints,<br/>fairness and business objectives"]
+    E["5. Serving & Feedback<br/>Deliver recommendations and capture<br/>impressions, clicks and conversions"]
+
+    A --> B --> C --> D --> E
+    E -. "Feedback loop" .-> A
+```
+
 ## 1.1 The gap between an outcome and a safety claim
 
 Consider four observations:
