@@ -15,20 +15,6 @@
 
 ## Chapter map
 
-```mermaid
-flowchart TD
-    A[System and intended task] --> B[Specific claim]
-    B --> C[Specification and operating conditions]
-    C --> D[Observable evidence]
-    D --> E[Independent checks]
-    E --> F{Does evidence support the claim?}
-    F -->|Yes, within scope| G[Qualified conclusion]
-    F -->|No| H[Failure or counterexample]
-    F -->|Not enough| I[Unresolved]
-    G --> J[Assumptions, uncertainty, limits]
-    H --> J
-    I --> J
-```
 
 *Figure 1.1 — An original teaching diagram of the evidence chain. The arrows describe a reasoning workflow, not a universal certification procedure.*
 
