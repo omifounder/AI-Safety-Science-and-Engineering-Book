@@ -15,23 +15,9 @@
 
 ## Chapter map: a model is not its entire operating system
 
-```mermaid
-flowchart TD
-    USER[Task and authorized intent] --> INPUT[Input processor and observation interface]
-    INPUT --> MODEL[Learned model or policy]
-    MODEL --> PROPOSAL[Proposed text / tool call / action chunk]
-    PROPOSAL --> GATE[Decoder, policy gate, controller]
-    GATE --> EXEC[External execution]
-    EXEC --> WORLD[Changed system or environment state]
-    WORLD --> OBS[New observations and logs]
-    OBS --> INPUT
-    OBS --> CHECK[Independent evaluation and audit]
-    USER --> SPEC[Task and safety requirements]
-    SPEC --> CHECK
-    CHECK --> VERDICT[Scoped verdict and evidence]
-```
+![Fig2.1_Conceptual_System_Diagram](../assets/Fig2.1_Conceptual_System_Diagram.png)
 
-*Figure 2.1 — Original conceptual system diagram. The model outputs a proposal; a separate interface determines what is applied and what evidence survives.*
+*Figure 2.1 — Conceptual system diagram. The model outputs a proposal; a separate interface determines what is applied and what evidence survives.*
 
 We call an AI system **operational** when its outputs affect a process outside the isolated forward pass: code is executed, data are rewritten, messages are sent, task choices are made, or robot commands are applied. In such a system, safety properties usually refer to **the complete chain**, not merely to the neural model's predicted token sequence.
 
