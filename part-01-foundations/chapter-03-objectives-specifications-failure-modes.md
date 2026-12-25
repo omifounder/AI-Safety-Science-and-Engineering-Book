@@ -15,22 +15,9 @@
 
 ## Chapter map: from intention to outcome
 
-```mermaid
-flowchart TD
-    INTENT[Intended behavior] --> SPEC[Declared specification]
-    SPEC --> PROXY[Reward / loss / test / benchmark proxy]
-    PROXY --> OPT[Training or task optimization]
-    OPT --> POLICY[Policy and action proposals]
-    POLICY --> EXEC[Execution in an environment]
-    EXEC --> OBS[Measurements and labels]
-    OBS --> EVAL[Evaluator and report]
-    EVAL --> CLAIM[Safety or performance claim]
-    INTENT -. possible mismatch .-> PROXY
-    SPEC -. possible implementation error .-> EVAL
-    EXEC -. unobserved outcome .-> OBS
-```
+![Fig3.1_Intented_Behaviour](../assets/Fig3.1_Intented_Behaviour.png)
 
-*Figure 3.1 — Original teaching diagram. A failure can arise at the specification, optimization, interface, sensing, or inference boundary; the last reported metric does not reveal the cause by itself.*
+*Figure 3.1 — Teaching diagram. A failure can arise at the specification, optimization, interface, sensing, or inference boundary; the last reported metric does not reveal the cause by itself.*
 
 A safety requirement begins as an intention: do the useful task without producing unacceptable consequences. To make that intention operational, someone defines objectives, predicates, and measurements. The system then acts in an environment, and the evidence is interpreted against the definitions. Every arrow is a potential source of mismatch.
 
@@ -394,18 +381,7 @@ These gaps define the agenda for the later chapters. Chapter 4 asks how to valid
 
 ## 3.11 Visual recap — distinguish what fails
 
-```mermaid
-flowchart LR
-    A[Desired behavior] --> B{Specification captures it?}
-    B -->|No| S[Specification gap]
-    B -->|Yes| C{Implementation computes it?}
-    C -->|No| I[Implementation gap]
-    C -->|Yes| D{Evidence trustworthy?}
-    D -->|No| E[Integrity or observation gap]
-    D -->|Yes| F{Environment within scope?}
-    F -->|No| G[Distribution / assurance gap]
-    F -->|Yes| H[Qualified evaluated claim]
-```
+![Fig3.2_Visual_Recap](../assets/Fig3.2_Visual_Recap.png)
 
 *Figure 3.2 — Visual recap. Fixing a later link does not necessarily repair an earlier mismatch.*
 
