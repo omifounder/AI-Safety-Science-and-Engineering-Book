@@ -15,6 +15,7 @@
 
 ## Chapter map
 
+![1.1 Technical Diagram](../assets/ch01/Fig1.1_Teaching_Diagram.png)
 
 *Figure 1.1 — Teaching diagram of the evidence chain. The arrows describe a reasoning workflow, not a universal certification procedure.*
 
