@@ -131,27 +131,8 @@ a_t\sim\pi_\theta(\cdot\mid h_t).
 
 After the action is authorized and applied, the environment returns an observation $o_{t+1}$, updating the history. This description is deliberately broad: a deployed agent may contain multiple models, deterministic rules, state summaries, or a planner, rather than one stationary policy.
 
-```mermaid
-sequenceDiagram
-    participant U as Authorized user
-    participant A as Agent/model
-    participant P as Permission/validation layer
-    participant E as External environment
-    participant L as Trusted log/checker
-    U->>A: Task and constraints
-    A->>P: Proposed tool call
-    P->>P: Check schema and authority
-    alt Authorized
-        P->>E: Execute permitted action
-        E-->>A: Tool result / observation
-        E-->>L: Execution record
-    else Rejected
-        P-->>A: Rejection and reason
-        P-->>L: Denial record
-    end
-    A-->>U: Completion report
-    L->>L: Evaluate outcome independently
-```
+![Fig2.2_Agent_Workflow](../assets/Fig2.2_Agent_Workflow.png)
+
 
 *Figure 2.2 — Original agent workflow. The permission decision, executed action, tool result, and completion report are separate events. The diagram does not assert that every real deployment implements this boundary securely.*
 
@@ -360,16 +341,7 @@ A system-level investigation should ask **which interface changed** before treat
 
 ## 2.10 Visual recap — four separations to remember
 
-```mermaid
-flowchart TB
-    M[Model computation] --> P[Proposal]
-    P --> A[Authorization and decoding]
-    A --> X[Execution]
-    X --> O[Observed outcome]
-    O --> E[Independent assessment]
-    P -. not equal .-> X
-    M -. not equivalent .-> E
-```
+![Fig2.3_Visual_Recap](../assets/Fig2.3_Visual_Recap.png)
 
 *Figure 2.3 — Visual recap. Proposed actions, executed actions, and evaluated outcomes are distinct scientific objects.*
 
