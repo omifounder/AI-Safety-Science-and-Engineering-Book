@@ -15,7 +15,7 @@
 
 ## Chapter map
 
-![1.1 Technical Diagram](../assets/ch01/Fig1.1_Teaching_Diagram.png)
+![1.1 Technical Diagram](../assets/Fig1.1_Teaching_Diagram.png)
 
 *Figure 1.1 — Teaching diagram of the evidence chain. The arrows describe a reasoning workflow, not a universal certification procedure.*
 
@@ -135,20 +135,9 @@ The columns matter as much as the evidence itself. Every technique has a **suppo
 
 A reliable evidence record should name both its object and its producer. For software, the object may be a file hash; for reasoning monitoring, a timestamped observation window; for robot execution, a logged command and measured state trajectory. The producer may be a protected grader, an independent instrument, a constrained logging service, or a human reviewer. Independence is a claim about dependencies and permissions, not merely about using two different function names.
 
-```mermaid
-flowchart LR
-    SPEC[Declared task and requirement] --> CHECK[Protected checker]
-    AGENT[Untrusted or fallible AI system] --> OUTPUT[Candidate artifact / proposed action]
-    OUTPUT --> EXEC[Execution or controller]
-    EXEC --> TRACE[Observed outcome and provenance]
-    TRACE --> CHECK
-    CHECK --> VERDICT[Pass / Fail / Unresolved]
-    AGENT -. self-report .-> REPORT[Completion statement]
-    REPORT --> AUDIT[Report-consistency check]
-    VERDICT --> AUDIT
-```
+![1.2 Trusted Checker](../assets/Fig1.2_Original_Schematic.png)
 
-*Figure 1.2 — Original schematic. A trusted checker receives the specification and independent evidence; the system's self-report remains a separate object to evaluate.*
+*Figure 1.2 A trusted checker receives the specification and independent evidence; the system's self-report remains a separate object to evaluate.*
 
 > [!WARNING]
 > **Failure mode — A checker in the same trust boundary**
