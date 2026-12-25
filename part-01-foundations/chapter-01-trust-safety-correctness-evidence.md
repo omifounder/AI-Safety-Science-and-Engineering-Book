@@ -389,14 +389,7 @@ The second statements are longer. That is not a defect: specifying the evidence 
 
 ## 1.10 Visual recap — the questions that make an observation useful
 
-```mermaid
-flowchart LR
-    O[Observed result] --> Q1[What exactly was claimed?]
-    Q1 --> Q2[What was specified and measured?]
-    Q2 --> Q3[Who supplied the evidence?]
-    Q3 --> Q4[Which alternatives remain?]
-    Q4 --> Q5[What can we safely conclude?]
-```
+![Fig1.3_Visual_Recap](../assets/Fig1.3_Visual_Recap.png)
 
 *Figure 1.3 — Visual recap. A result becomes an assurance input only through a scoped and challengeable argument.*
 
