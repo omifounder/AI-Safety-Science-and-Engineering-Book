@@ -3,7 +3,7 @@
 *Part I — Foundations*  
 **Concept2Code | First manuscript draft**
 
-> **Central question.** When an AI system appears to work, what evidence justifies a claim that it is correct, trustworthy, or safe—and what would falsify that claim?
+> **Central question.** *When an AI system appears to work, what evidence justifies a claim that it is correct, trustworthy, or safe—and what would falsify that claim?*
 
 | At a glance | |
 |---|---|
@@ -29,7 +29,7 @@ flowchart TD
     I --> J
 ```
 
-*Figure 1.1 — An original teaching diagram of the evidence chain. The arrows describe a reasoning workflow, not a universal certification procedure.*
+*Figure 1.1 — Teaching diagram of the evidence chain. The arrows describe a reasoning workflow, not a universal certification procedure.*
 
 ## 1.1 The gap between an outcome and a safety claim
 
